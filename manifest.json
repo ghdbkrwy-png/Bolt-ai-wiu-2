@@ -1,0 +1,31 @@
+{
+  "name": "WIU AI",
+  "short_name": "WIU AI",
+  "description": "معلم ذكي يشرح لك أي شيء على سبورة تفاعلية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f6fb",
+  "theme_color": "#1d1b24",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icons/mascot.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/mascot-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/mascot-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
